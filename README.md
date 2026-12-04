@@ -19,7 +19,7 @@ Centralized documentation, validation reports, empirical telemetry data, Foxglov
 |---|---|---:|---:|---|---|
 | **Task 1** | [ROS 2 Connection and Car Interface Validation](./tasks/task-01-ros2-interface-validation.md) | ~1.5 h | TBD | **Completed** | Topic/service discovery, ~20 Hz checks, Ackermann control, AS state machine, EBS & reset |
 | **Task 2** | [Recording Setup (MCAP) and Foxglove Plotting](./tasks/task-02-recording-and-plotting.md) | ~1.0 h | TBD | **Completed** | [`scripts/record_bag.sh`](./scripts/record_bag.sh), MCAP + `--use-sim-time` setup, Foxglove Speed & Steering plots |
-| **Task 3** | Models, Sensors and Noise | ~1.5 h | — | Pending | Vehicle/tyre/actuator/sensor inventory, cone ground-truth FOV check, noise/delay config, ZED2i impact |
+| **Task 3** | [Models, Sensors, and Noise Evaluation](./tasks/task-03-models-sensors-and-noise.md) | ~1.5 h | TBD | **Completed** | 6-subsystem code inventory, `DynamicBicycle` preset comparison, `cone_fusion` FOV proof, ZED2i impact |
 | **Task 4** | Vehicle Dynamics | ~1.5 h | — | Pending | 75 m straight-line accel & 10 m/s step steer across vehicle models (speed, yaw rate, lateral accel) |
 | **Task 5** | Formula Student Events | ~1.5 h | — | Pending | Acceleration, Skidpad, Autocross, Trackdrive with built-in controller (lap time, cones hit, finish) |
 | **Task 6** | Batch Running and Repeatability | ~0.5 h | — | Pending | Headless script execution, real-time factor (>1x check), fixed-seed 5-run lap-time spread |
@@ -133,5 +133,6 @@ eufs_logs/
 │   └── record_bag.sh                                # Reusable MCAP + sim-time recorder for Tasks 4-6
 └── tasks/
     ├── task-01-ros2-interface-validation.md         # Task 1 report
-    └── task-02-recording-and-plotting.md            # Task 2 report
+    ├── task-02-recording-and-plotting.md            # Task 2 report
+    └── task-03-models-sensors-and-noise.md          # Task 3 report
 ```
